@@ -14,6 +14,6 @@ Unfortunately, there is no such thing as a plastic, compost or paper sensor/dete
 
 ###  4. Speed up process of Computer Vision
 
-Currently, it can take up to 3 days to detect a single article of waste. This process involves gathering waste materials, obtaining positive images (images with the object inside), cropping images, and training the samples to obtain a classifier. 
+Currently, it can take up to 3 days to create an XML file for the detection of waste. This process involves gathering waste materials, obtaining positive images (images with the object inside), cropping images, and training the samples to obtain a classifier. 
 
 
