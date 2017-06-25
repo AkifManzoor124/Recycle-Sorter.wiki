@@ -4,4 +4,4 @@ The Recycle Sorter is an autonomous garbage compartment unit capable of separati
 
 First Prototype: 
 
-The first prototype will only consist of the essential parts of the project which includes the detection of garbage and sorting. The detection of the garbage will be done by using Object recognition and metal detection. More information will be provided in the _Object Recognition_ and _Metal Detection_ page. 
+The first prototype will only consist of the essential parts of the project which includes the detection of garbage and sorting. The detection of the garbage will be done by using Object recognition and metal detection. More information is provided in the _Object Recognition_ and _Metal Detection_ page. 
