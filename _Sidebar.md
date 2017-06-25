@@ -1,5 +1,6 @@
-//Edit <Username> and <Project Name> to reflect your situation
-1.[Home](https://github.com/<Username>/<Project Name>/wiki)
-+ [<FirstPageName>](https://github.com/<Username>/<Project Name>/wiki/<FirstPageName>)
-+ [<SecondPageName>](https://github.com/<Username>/<Project Name>/wiki/<SecondPageName>)
-+ [<ThirdPageName>](https://github.com/<Username>/<Project Name>/wiki/<ThirdPageName>)
++ [Home](https://github.com/<AkifManzoor124>/Recycle-Sorter/wiki)
++ [Challenges](https://github.com/AkifManzoor124/Recycle-Sorter/wiki/Challenges)
++ [Facts--The Why](https://github.com/AkifManzoor124/Recycle-Sorter/wiki/Facts--The-Why%3F)
++ [Introduction-Recycle Sorter](https://github.com/AkifManzoor124/Recycle-Sorter/wiki/Introduction-%7C-Recycle-Sorter)
++ [Requirements](https://github.com/AkifManzoor124/Recycle-Sorter/wiki/Requirements)
+
