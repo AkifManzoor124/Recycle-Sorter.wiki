@@ -7,3 +7,5 @@ The Recycle Sorter is an autonomous garbage compartment unit capable of separati
 First Prototype: 
 
 The first prototype will only consist of the essential parts of the project which includes the detection of garbage and sorting. The detection of the garbage will be done by using Object recognition and metal detection. More information is provided in the _Object Recognition_ and _Metal Detection_ page. 
+
+The recycle sorter is anticipated to be realised for consumer operation at the University of Ottawa’s engineering building, SITE, this upcoming September. Follow along with Chartwell’s and the Ottabotics team for updates on this project, and to perhaps provide assistance in the innovation of a cleaner community! 
